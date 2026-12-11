@@ -1,0 +1,11 @@
+id: nlp
+name: Natural Language Processing
+name_ar: معالجة اللغات الطبيعية
+description: Tokenization, language models, word embeddings and transformers.
+language: en            # main language of the documents (answers can still be Arabic)
+# collection: nlp       # optional; defaults to the id
+# chunk_size: 800
+# chunk_overlap: 120
+# top_k: 6
+prompt_notes: |
+  Use standard NLP terminology. When a formula or algorithm is in the excerpts, state it exactly as given.

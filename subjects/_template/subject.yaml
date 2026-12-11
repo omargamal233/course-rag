@@ -1,0 +1,10 @@
+# Copy this folder to subjects/<new_id>/ and edit. The folder name must equal `id`.
+# Then put the files (.pdf, .pptx, .md, .txt) in documents/ and index them:
+#   python scripts/ingest.py <new_id>        (or POST /subjects/<new_id>/ingest)
+id: new_subject
+name: Subject name in English
+name_ar: اسم المقرر
+description: One line shown in the subject selector.
+language: en
+prompt_notes: |
+  Optional subject-specific instructions for the model.

@@ -1,0 +1,7 @@
+{"question": "What does Byte-Pair Encoding do?", "expected_source": "week1_tokenization_ngrams.md"}
+{"question": "How is a bigram probability estimated from counts?", "expected_source": "week1_tokenization_ngrams.md"}
+{"question": "What is the difference between stemming and lemmatization?", "expected_source": "week1_tokenization_ngrams.md"}
+{"question": "What is the difference between CBOW and Skip-gram?", "expected_source": "week2_word_embeddings.md"}
+{"question": "How can FastText handle out-of-vocabulary words?", "expected_source": "week2_word_embeddings.md"}
+{"question": "Why is the dot product divided by the square root of d_k in attention?", "expected_source": "week3_transformers.md"}
+{"question": "How is BERT pre-trained?", "expected_source": "week3_transformers.md"}

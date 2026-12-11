@@ -1,0 +1,17 @@
+langchain>=1.0
+langchain-core
+langchain-groq
+langchain-qdrant
+langchain-text-splitters
+langchain-huggingface        # multilingual embeddings (loaded lazily)
+sentence-transformers        # runs intfloat/multilingual-e5-small on CPU
+qdrant-client
+fastapi
+uvicorn[standard]
+pydantic>=2
+python-dotenv
+pyyaml
+pypdf                        # .pdf loader
+python-pptx                  # .pptx loader
+pytest
+httpx                        # FastAPI TestClient
